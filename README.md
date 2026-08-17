@@ -224,5 +224,3 @@ An Omarchy update may overwrite:
 ```
 
 If the issue is fixed upstream, this workaround may no longer be necessary.
-
-## License
